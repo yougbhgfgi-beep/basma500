@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" width="1200" height="1000">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4a0e18"/><stop offset=".55" stop-color="#8a1f33"/><stop offset="1" stop-color="#d9a05b"/></linearGradient>
+    <radialGradient id="glow"><stop stop-color="#fff0c8" stop-opacity=".42"/><stop offset="1" stop-color="#fff0c8" stop-opacity="0"/></radialGradient>
+  </defs>
+  <rect width="1200" height="1000" fill="url(#bg)"/>
+  <circle cx="600" cy="420" r="390" fill="url(#glow)"/>
+  <rect x="70" y="70" width="1060" height="860" rx="46" fill="none" stroke="#f4dfad" stroke-opacity=".65" stroke-width="3"/>
+  <text x="600" y="400" text-anchor="middle" fill="#e8cf9a" font-family="Georgia,serif" font-size="36" letter-spacing="10">BASMA DESIGN</text>
+  <text x="600" y="500" text-anchor="middle" fill="#fff7ed" font-family="Georgia,serif" font-style="italic" font-size="82">Your Love Story</text>
+  <text x="600" y="570" text-anchor="middle" fill="#f6e3b8" font-family="Tahoma,sans-serif" font-size="38">معاينة هدية خاصة</text>
+  <text x="600" y="860" text-anchor="middle" fill="#f4dfad" font-family="Georgia,serif" font-style="italic" font-size="24">Every Memory Has Its Own Signature</text>
+</svg>

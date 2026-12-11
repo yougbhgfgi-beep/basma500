@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --color-ink: #06201a;
+  --color-pine: #0a3428;
+  --color-burgundy: #5e1423;
+  --color-burg2: #8a2438;
+  --color-gold: #c9a86a;
+  --color-gold-2: #e8cf9a;
+  --color-cream: #fdf6ec;
+  --color-blush: #f6c9d4;
+}
+
+html { scroll-behavior: smooth; scroll-padding-top: 84px; }
+body { font-family: var(--font-cairo), system-ui, sans-serif; background: #06201a; color: #fdf6ec; overflow-x: hidden; -webkit-font-smoothing: antialiased; }
+.font-display-en { font-family: var(--font-playfair), serif; }
+.font-script { font-family: var(--font-script), cursive; }
+.font-serif-ar { font-family: var(--font-amiri), var(--font-cairo), serif; }
+
+::selection { background: #c9a86a; color: #2a1806; }
+::-webkit-scrollbar { width: 9px; }
+::-webkit-scrollbar-track { background: #06201a; }
+::-webkit-scrollbar-thumb { background: #1d4a3b; border-radius: 99px; }
+
+.gold-text { background: linear-gradient(120deg,#f6e6bd,#c9a86a 45%,#f3dfae 70%,#b58f4e); -webkit-background-clip: text; background-clip: text; color: transparent; }
+.ltr { direction: ltr; unicode-bidi: isolate; }
+
+/* أزرار موحّدة — داخل layer عشان كلاسات Tailwind (مثل hidden / sm:inline-flex) تقدر تتحكم فيها */
+@layer components {
+.btn { display: inline-flex; align-items: center; justify-content: center; gap: .55rem; border-radius: 9999px; font-weight: 700; cursor: pointer; white-space: nowrap; transition: transform .35s ease, box-shadow .35s ease, background .35s ease, border-color .35s ease; -webkit-tap-highlight-color: transparent; }
+.btn:active { transform: scale(.97); }
+.btn-gold { background: linear-gradient(120deg,#f4e2b4,#c9a86a); color: #2a1806; padding: .95rem 1.9rem; box-shadow: 0 14px 34px -14px rgba(201,168,106,.7); }
+.btn-gold:hover { transform: translateY(-2px); box-shadow: 0 20px 40px -14px rgba(201,168,106,.85); }
+.btn-outline { border: 1px solid rgba(232,207,154,.42); color: #f3dfae; padding: .95rem 1.9rem; background: rgba(232,207,154,.04); }
+.btn-outline:hover { background: rgba(232,207,154,.12); border-color: rgba(232,207,154,.85); transform: translateY(-2px); }
+.btn-sm { padding: .78rem 1rem; font-size: .9rem; }
+}
+
+.hairline { height: 1px; background: linear-gradient(90deg, transparent, rgba(201,168,106,.55), transparent); }
+
+/* لوحة الإدارة بتستخدم .glass — داخل layer عشان كلاسات Tailwind تقدر تعدّلها */
+@layer components {
+.glass {
+  background: linear-gradient(145deg, rgba(255,255,255,.07), rgba(255,255,255,.03));
+  border: 1px solid rgba(232,207,154,.18);
+  backdrop-filter: blur(16px) saturate(120%);
+  -webkit-backdrop-filter: blur(16px) saturate(120%);
+}
+}
+
+:focus-visible { outline: 2px solid #e8cf9a; outline-offset: 3px; }
+
+@keyframes twinkle { 0%,100% { opacity: .25; transform: scale(.8); } 50% { opacity: 1; transform: scale(1.2); } }
+@keyframes floaty { 0%,100% { transform: translateY(0); } 50% { transform: translateY(-10px); } }
+@keyframes sway { 0%,100% { transform: rotate(-.8deg); } 50% { transform: rotate(.8deg); } }
+@keyframes ring { 0% { transform: scale(.9); opacity: .7; } 100% { transform: scale(1.7); opacity: 0; } }
+.animate-twinkle { animation: twinkle 3s ease-in-out infinite; transform-origin: center; transform-box: fill-box; }
+.animate-floaty { animation: floaty 7s ease-in-out infinite; }
+.animate-floaty2 { animation: floaty 5s ease-in-out infinite; }
+.animate-sway { animation: sway 7s ease-in-out infinite; transform-origin: bottom center; }
+.animate-ring { animation: ring 2.4s ease-out infinite; }
+
+.card-shine { position: relative; overflow: hidden; }
+.card-shine::after { content: ""; position: absolute; inset: 0; background: linear-gradient(115deg, transparent 35%, rgba(255,255,255,.1) 50%, transparent 65%); transform: translateX(130%); transition: transform 1s ease; pointer-events: none; }
+.card-shine:hover::after { transform: translateX(-130%); }
+
+input, textarea, select { outline: none; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation-duration: .01ms !important; animation-iteration-count: 1 !important; transition-duration: .01ms !important; scroll-behavior: auto !important; }
+}
