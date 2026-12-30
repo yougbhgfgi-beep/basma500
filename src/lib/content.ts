@@ -73,9 +73,16 @@ export const THEMES: Record<string, { bg: string; label: string }> = {
   friendship: { bg: "linear-gradient(150deg,#07332b,#0f6b57 55%,#7fd1b9)", label: "أخضر" },
   night: { bg: "linear-gradient(150deg,#05060f,#0b1230 55%,#26335f)", label: "ليلي" },
   basma: { bg: "linear-gradient(150deg,#4a0e18,#8a1f33 50%,#d9a05b)", label: "نبيتي وذهبي" },
+  christmas: { bg: "linear-gradient(150deg,#06201a,#115238 55%,#8B1228)", label: "كريسماس" },
 };
 
 export const SEED_DESIGNS = [
+  {
+    name: "Christmas Love", nameAr: "حكايتنا في ليلة الكريسماس", category: "christmas",
+    description: "حكاية حب في ليلة الكريسماس: شجرة مزيّنة بذكريات مخفية، رسالة سرية، ألبوم صور وموسيقى شتوية، بتتفتح بكلمة سر love.",
+    demoUrl: "https://yougbhgfgi-beep.github.io/basma40/", password: "love", imageUrl: "/previews/christmas-love.svg",
+    price: 350, status: "available", sortOrder: 0, theme: "christmas", badge: "كريسماس",
+  },
   {
     name: "Pink Love", nameAr: "حب وردي", category: "love",
     description: "حديقة سرية بألوان وردية ناعمة وفراشات وقلوب، بتتفتح بكلمة سر خاصة.",

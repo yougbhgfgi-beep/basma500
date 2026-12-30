@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1000" width="1200" height="1000" role="img" aria-label="Christmas Love">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06201a"/><stop offset=".5" stop-color="#0f4a35"/><stop offset="1" stop-color="#4d0f1c"/>
+    </linearGradient>
+    <radialGradient id="glow" cx=".5" cy=".28" r=".65">
+      <stop offset="0" stop-color="#ffeab8" stop-opacity=".32"/><stop offset="1" stop-color="#ffeab8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#fff6dc"/><stop offset=".5" stop-color="#e8cf9a"/><stop offset="1" stop-color="#9c7a3c"/>
+    </linearGradient>
+    <linearGradient id="pine" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#23895f"/><stop offset="1" stop-color="#09301f"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="1000" fill="url(#bg)"/>
+  <rect width="1200" height="1000" fill="url(#glow)"/>
+  <g fill="#f6e3b8" opacity=".12">
+    <circle cx="160" cy="180" r="100"/><circle cx="1050" cy="160" r="140"/>
+    <circle cx="980" cy="800" r="160"/><circle cx="200" cy="820" r="80"/>
+  </g>
+  <g fill="#ffe9b0" opacity=".65" font-family="Georgia,serif">
+    <text x="150" y="210" font-size="48">✦</text><text x="1010" y="270" font-size="36">✦</text>
+    <text x="140" y="760" font-size="38">✦</text><text x="1040" y="700" font-size="52">✦</text>
+    <text x="600" y="790" font-size="24" text-anchor="middle">✦ ✦ ✦</text>
+  </g>
+  <rect x="70" y="70" width="1060" height="860" rx="46" fill="none" stroke="url(#gold)" stroke-opacity=".6" stroke-width="2"/>
+  <rect x="92" y="92" width="1016" height="816" rx="34" fill="none" stroke="#f6e3b8" stroke-opacity=".18" stroke-width="1"/>
+  <!-- Christmas tree with ornaments -->
+  <g transform="translate(600 560)">
+    <ellipse cx="0" cy="0" rx="150" ry="120" fill="#ffeab8" opacity=".14"/>
+    <path d="M0 -210 L58 -110 Q0 -94 -58 -110 Z" fill="url(#pine)"/>
+    <path d="M0 -160 L98 -10 Q0 14 -98 -10 Z" fill="url(#pine)"/>
+    <path d="M0 -90 L140 95 Q0 124 -140 95 Z" fill="url(#pine)"/>
+    <path d="M0 -210 L58 -110 Q0 -94 -58 -110 Z" fill="#fff" opacity=".06"/>
+    <rect x="-10" y="95" width="20" height="24" rx="2" fill="#5a3420"/>
+    <path d="M-45 -110 Q0 -94 45 -110" stroke="#e8cf9a" stroke-opacity=".7" stroke-width="1.5" fill="none" stroke-dasharray="0.1 5"/>
+    <path d="M-73 -10 Q0 14 73 -10" stroke="#e8cf9a" stroke-opacity=".7" stroke-width="1.5" fill="none" stroke-dasharray="0.1 5"/>
+    <path d="M-105 95 Q0 124 105 95" stroke="#e8cf9a" stroke-opacity=".7" stroke-width="1.5" fill="none" stroke-dasharray="0.1 5"/>
+    <path d="M0 -232 l4.5 10.5 11 .8 -8.5 7.2 2.7 10.8L0 -207.4l-9.7 6.4 2.7-10.8-8.5-7.2 11-.8z" fill="url(#gold)"/>
+    <circle cx="0" cy="-150" r="5" fill="url(#gold)"/>
+    <circle cx="-32" cy="-58" r="6" fill="#e9a0b6"/>
+    <circle cx="44" cy="-38" r="6" fill="url(#gold)"/>
+    <circle cx="-72" cy="48" r="7" fill="#a82c44"/>
+    <circle cx="20" cy="58" r="7" fill="url(#gold)"/>
+    <circle cx="88" cy="82" r="7" fill="#e9a0b6"/>
+    <circle cx="-92" cy="88" r="7" fill="url(#gold)"/>
+  </g>
+  <text x="600" y="240" text-anchor="middle" fill="#f6e3b8" opacity=".9" font-family="Georgia,'Times New Roman',serif" font-size="22" letter-spacing="11">CHRISTMAS EDITION</text>
+  <text x="600" y="330" text-anchor="middle" fill="#fdf6ec" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="86">Christmas Love</text>
+  <text x="600" y="400" text-anchor="middle" fill="#f6e3b8" font-family="'Segoe UI',Tahoma,sans-serif" font-size="38" opacity=".95">حكايتنا في ليلة الكريسماس</text>
+  <line x1="440" y1="835" x2="760" y2="835" stroke="#f6e3b8" stroke-opacity=".45"/>
+  <text x="600" y="885" text-anchor="middle" fill="url(#gold)" font-family="Georgia,'Times New Roman',serif" font-size="27" letter-spacing="9">BASMA DESIGN</text>
+  <text x="600" y="918" text-anchor="middle" fill="#f6e3b8" opacity=".65" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="19">Every Memory Has Its Own Signature</text>
+</svg>
